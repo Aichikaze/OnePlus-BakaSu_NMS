@@ -14,7 +14,7 @@
   "bindgen": "",
   "rust_build": true,
   "disk_cleanup": true,
-  "hmbird": true,
+  "hmbird": false,
   "NMS": true,
   "stock_config": true,
   "opt": true,
